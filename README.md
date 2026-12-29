@@ -25,6 +25,9 @@ are in `src/pages/_layout.tsx`, the styles in `src/styles.ts`.
 
 `pnpm run typecheck` checks the types. `pnpm test` builds the app and tests the result.
 
+Add packages with `pnpm add`, not with npm. Vura installs from `pnpm-lock.yaml` and stops the
+build when that file is out of date.
+
 ## Deploy it on Vura
 
 **You made this app with New project on [app.vura.io](https://app.vura.io).** It is connected
