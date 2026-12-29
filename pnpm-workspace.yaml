@@ -1,5 +1,3 @@
-packages:
-  - .
-
+# pnpm runs install scripts only for the packages named here.
 onlyBuiltDependencies:
   - esbuild

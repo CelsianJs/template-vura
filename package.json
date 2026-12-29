@@ -3,19 +3,23 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.11.0",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "vura dev",
     "build": "vura build",
-    "start": "vura start"
+    "typecheck": "tsc --noEmit",
+    "test": "vura build && node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@celsian/vura-core": "^0.5.1",
-    "what-framework": "^0.11.1",
-    "ws": "^8.18.0"
+    "@celsian/vura-core": "0.14.0",
+    "what-framework": "^0.16.0"
   },
   "devDependencies": {
-    "@celsian/vura-cli": "^0.5.1",
-    "typescript": "^5.7.0"
+    "@celsian/vura-cli": "0.14.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^6.0.0"
   }
 }
