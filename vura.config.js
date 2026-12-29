@@ -1,3 +1,3 @@
-import { defineConfig } from "@celsian/vura-core";
+import { defineConfig } from '@celsian/vura-core/config';
 
 export default defineConfig({});
